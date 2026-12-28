@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>옥탑방동만이 제품 링크</title>
+<meta name="description" content="옥탑방동만이 영상에 나온 가전과 생활용품을 번호로 찾는 페이지">
+<meta property="og:title" content="옥탑방동만이 제품 링크">
+<meta property="og:description" content="영상에서 본 번호로 제품을 찾아보세요">
+<style>
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css");
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e1a18);--ink:light-dark(#14211f,#eef4f0);--soft:light-dark(#53625e,#a9bab3);--line:light-dark(#dbe3de,#2a3b36);--tile:light-dark(#e6f0e6,#1b302a);--red:#d3281f;--turf:#2f7d43}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+.in{max-width:760px;margin:0 auto;padding-inline:18px}
+.ad{background:#14211f;color:#fff;font-size:14px;line-height:1.5;padding-block:10px}
+.ad p{margin-block:0}
+header{position:relative;background:#2b5d7c;height:clamp(250px,42vw,360px);overflow:hidden;color:#fff}
+header svg{position:absolute;inset:0;width:100%;height:100%}
+header .in{position:relative;padding-top:26px}
+h1{margin:0;font-size:clamp(34px,8vw,50px);line-height:1.05;font-weight:800;letter-spacing:-.03em}
+header p{margin:8px 0 0;font-size:17px}
+.find{background:var(--turf);padding-block:16px;color:#fff}
+.find label{display:block;font-weight:700;margin-bottom:8px}
+#q{width:100%;height:52px;border:0;border-radius:8px;padding:0 16px;font:inherit;font-size:18px;background:#fff;color:#14211f}
+#q::placeholder{color:#5d6b67}
+:focus-visible{outline:3px solid #ffd23e;outline-offset:2px}
+#cats{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+#cats:empty{display:none}
+#cats button{min-height:44px;padding:0 16px;border:1.5px solid #fff;border-radius:22px;background:none;color:#fff;font:inherit;font-weight:600;cursor:pointer}
+#cats button[aria-pressed=true]{background:#fff;color:#1d5a2e}
+ul{list-style:none;margin:0;padding:0}
+li{display:grid;grid-template-columns:92px minmax(0,1fr);gap:4px 16px;padding-block:20px;border-bottom:1px solid var(--line)}
+li.hit{box-shadow:0 0 0 100vmax var(--tile);clip-path:inset(0 -100vmax);background:var(--tile)}
+.pic{grid-row:span 2;width:92px;height:92px;border-radius:8px;background:var(--tile);display:grid;place-items:center;overflow:hidden;font-size:36px;font-weight:800;letter-spacing:-.04em}
+.pic img{width:100%;height:100%;object-fit:cover;background:#fff}
+h2{margin:0;font-size:18px;line-height:1.35;font-weight:700}
+h2 b{color:light-dark(#c0221a,#ff8a80);margin-right:6px}
+.go{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.go a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:8px;font-weight:700;text-decoration:none;font-size:15px}
+.buy{background:var(--red);color:#fff}
+.ali{background:var(--ink);color:var(--bg)}
+.vid{color:var(--ink);text-decoration:underline!important;text-underline-offset:4px;padding-inline:6px!important}
+#msg{padding-block:44px;margin:0;font-size:18px;color:var(--soft)}
+#msg:empty{display:none}
+#more{display:block;width:100%;min-height:52px;margin:20px 0;border:1.5px solid var(--ink);border-radius:8px;background:none;color:var(--ink);font:inherit;font-weight:700;cursor:pointer}
+[hidden]{display:none!important}
+footer{padding-block:28px 44px;font-size:14px;color:var(--soft)}
+footer a{color:var(--ink);display:inline-block;padding-block:10px;font-weight:700}
+footer p{margin:6px 0}
+</style>
+</head>
+<body>
+<div class="ad"><p class="in"><strong>광고</strong> · <span id="ad">이 페이지의 링크로 구매하시면 일정액의 수수료를 제공받습니다.</span></p></div>
+<header>
+<svg viewBox="0 0 1200 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f4c6b"/><stop offset="1" stop-color="#d98a72"/></linearGradient></defs>
+<path fill="url(#s)" d="M0 0h1200v420H0z"/>
+<path fill="#6c6f86" d="M0 250h70v-60h60v40h70v-80h50v100h80v-50h70v30h90v-90h46v70h84v-40h70v60h90v-110h56v80h84v-40h60v60h80v-90h60v70h80v220H0z"/>
+<path fill="#3f4d66" d="M0 290h110v-50h80v30h100v-60h60v70h130v-40h90v50h140v-70h70v50h110v-30h90v40h100v-60h60v50h60v160H0z"/>
+<g fill="#ffe2a0"><path d="M130 254h10v12h-10zM156 254h10v12h-10zM306 226h10v12h-10zM328 246h10v12h-10zM500 256h10v12h-10zM726 226h10v12h-10zM750 246h10v12h-10zM910 264h10v12h-10zM1096 236h10v12h-10zM1120 256h10v12h-10z"/></g>
+<path fill="#e9e2d6" d="M0 316h1200v50H0z"/><path fill="#c9bfb1" d="M0 352h1200v14H0z"/>
+<path fill="#2f7d43" d="M0 366h1200v54H0z"/>
+<path fill="none" stroke="#20323f" stroke-width="3" d="M0 196q200 70 400 14q110 44 215-6M785 204q210 60 415-10"/>
+<g fill="#fff0b8"><circle cx="90" cy="223" r="6"/><circle cx="190" cy="237" r="6"/><circle cx="290" cy="234" r="6"/><circle cx="400" cy="215" r="6"/><circle cx="500" cy="231" r="6"/><circle cx="880" cy="224" r="6"/><circle cx="980" cy="230" r="6"/><circle cx="1090" cy="219" r="6"/></g>
+<g><path fill="#a81d17" d="M606 246h12v146h-12zM782 246h12v146h-12z"/><path fill="#8f1712" d="M618 246h164v106H618z"/><path fill="#d3281f" d="M700 168l112 70v22H588v-22z"/><path fill="#ee4a3c" d="M700 168L588 238v22h70z"/><path fill="#ffe2a0" d="M692 262h16v14h-16z"/></g>
+<g><path fill="#1d5a2e" d="M640 392h130v8H640z"/><path fill="#b98652" d="M650 336h100v9H650z"/><path stroke="#7b5432" stroke-width="6" d="M666 345l54 48M734 345l-54 48"/><path fill="#2464a8" d="M622 362h30v8h-30zM748 362h30v8h-30z"/><path stroke="#1b4c82" stroke-width="5" d="M627 370v24M647 370v24M753 370v24M773 370v24"/></g>
+<g><path fill="#1d5a2e" d="M420 392h176v8H420z"/><path fill="#8b8f86" d="M430 394q10-96 76-98q66 2 76 98z"/><path fill="#6b7068" d="M506 296q66 2 76 98h-54z"/><path fill="#3b403a" d="M506 312l24 82h-48z"/></g>
+</svg>
+<div class="in"><h1>옥탑방동만이</h1><p>영상에 나온 제품, 여기 다 있어요.</p></div>
+</header>
+<div class="find"><div class="in"><label for="q">영상에서 본 번호나 제품 이름</label><input id="q" type="search" placeholder="예: 12" autocomplete="off" enterkeyhint="search"><div id="cats"></div></div></div>
+<main class="in"><p id="msg" role="status">제품을 불러오고 있어요.</p><ul id="list"></ul><button id="more" type="button" hidden>더 보기</button></main>
+<footer><div class="in">
+<p>가격과 재고는 판매 페이지에서 확인해 주세요.</p>
+<a href="https://www.youtube.com/@rooftopdongman">유튜브 채널 보기</a>
+</div></footer>
+<script>
+{
+const $=i=>document.getElementById(i),STEP=40;
+let all=[],cat='',shown=STEP;
+const HOSTS={coupang:['coupang.com'],ali:['aliexpress.com'],youtube:['youtube.com','youtu.be']},SHOP={coupang:['buy','쿠팡에서 보기'],ali:['ali','알리에서 보기']};
+const safe=(url,kind)=>{try{const u=new URL(url);if(u.protocol!=='https:')return'';return !kind||HOSTS[kind].some(h=>u.hostname===h||u.hostname.endsWith('.'+h))?url:''}catch{return''}};
+const el=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e};
+const link=(cls,text,href,rel)=>{const a=el('a',cls,text);a.href=href;a.target='_blank';a.rel=rel;return a};
+const row=(p,hit)=>{
+  const li=el('li',hit?'hit':''),pic=el('div','pic',p.no),src=safe(p.image);
+  if(src){const i=el('img');i.alt='';i.loading='lazy';i.referrerPolicy='no-referrer';i.onerror=()=>{pic.textContent=p.no};i.src=src;pic.replaceChildren(i)}
+  const info=el('div'),h=el('h2');h.append(el('b','',p.no+'번'),p.name);info.append(h);
+  const go=el('div','go'),buy=safe(p.link,p.shop),v=safe(p.youtube,'youtube');
+  if(buy)go.append(link(...SHOP[p.shop],buy,'sponsored noopener'));
+  if(v)go.append(link('vid','영상 보기',v,'noopener'));
+  li.append(pic,info,go);return li};
+const draw=()=>{
+  const q=$('q').value.trim().toLowerCase(),num=q.match(/^#?(\d+)\s*번?$/);
+  let r=all.filter(p=>!cat||p.category===cat);
+  if(num){const exact=all.filter(p=>+p.no===+num[1]);r=exact.length?exact:all.filter(p=>p.name.toLowerCase().includes(q))}
+  else if(q)r=r.filter(p=>[p.name,p.category].join(' ').toLowerCase().includes(q));
+  $('list').replaceChildren(...r.slice(0,shown).map(p=>row(p,!!num&&+p.no===+num[1])));
+  $('more').hidden=r.length<=shown;
+  $('msg').textContent=!all.length?'첫 제품을 준비하고 있어요. 곧 올라옵니다.':r.length?'':num?num[1]+'번 제품을 찾지 못했어요. 번호를 다시 확인해 주세요.':'찾는 제품이 없어요. 다른 이름으로 검색해 보세요.'};
+const chips=()=>{
+  const cs=[...new Set(all.map(p=>p.category).filter(Boolean))];
+  if(cs.length<2)return;
+  $('cats').replaceChildren(...['',...cs].map(c=>{const b=el('button','',c||'전체');b.type='button';b.setAttribute('aria-pressed',c===cat);
+    b.onclick=()=>{cat=c;$('q').value='';shown=STEP;[...$('cats').children].forEach(x=>x.setAttribute('aria-pressed',x===b));draw()};return b}))};
+const fromHash=()=>{const m=location.hash.match(/^#(\d+)$/);if(m){$('q').value=m[1];draw()}};
+$('q').oninput=()=>{shown=STEP;draw()};
+$('more').onclick=()=>{shown+=STEP;draw()};
+addEventListener('hashchange',fromHash);
+fetch('products.json?t='+Math.floor(Date.now()/60000)).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{
+  all=d.products.filter(p=>+p.no>0&&p.name&&SHOP[p.shop]&&safe(p.link,p.shop)).sort((a,b)=>b.no-a.no);
+  const ads=Object.values(d.disclosures||{}).filter(Boolean);if(ads.length)$('ad').textContent=ads.join(' ');chips();draw();fromHash()
+}).catch(()=>{$('msg').textContent='제품을 불러오지 못했어요. 잠시 후 새로고침해 주세요.'});
+}
+</script>
+</body>
+</html>
