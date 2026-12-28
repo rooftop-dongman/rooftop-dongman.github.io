@@ -4,5 +4,16 @@
     "coupang": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
     "ali": "알리익스프레스 링크로 구매하시면 제휴 활동에 따른 일정액의 수수료를 제공받습니다."
   },
-  "products": []
+  "products": [
+    {
+      "no": "001",
+      "code": "CP-324788226",
+      "shop": "coupang",
+      "name": "홈플래닛 초음파 가습기 4L, RD210/화이트",
+      "category": "생활가전",
+      "image": "https://thumbnail8.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/26159416953419-37907c07-742f-4851-af1e-1d2a176b996f.jpg",
+      "link": "https://link.coupang.com/a/jP8lpMishg",
+      "youtube": ""
+    }
+  ]
 }
